@@ -1,0 +1,2 @@
+user_id,entry_id,activity_type,cuff_bp_sys,cuff_bp_dia,cuff_hr,finger_bp_sys,finger_bp_dia,used_ratio_sys,used_ratio_dia,used_finger_area,p1_zero,p2_zero,p3_zero,measure_file_name,timestamp
+U001,fcc475b3,Resting_Sitting,148,64,76,126.3,78.8,0.55,0.72,1.10,3590.4,4342.4,4073.8,U001_20260323_101829_Resting_Sitting_deflating_fcc475b3_sig.csv,2026-03-23T10:20:21.426327

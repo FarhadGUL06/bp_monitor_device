@@ -1,0 +1,8 @@
+Qty,Value,Device,Package,Parts,Description,AVAILABILITY,CHECK_PRICES,DESCRIPTION,MF,MP,PACKAGE,PRICE,SNAPEDA_LINK,SPICEMODEL,SPICEPREFIX
+2,0.1uF,ESP32_WROVER_EAGLE-LTSPICE_CC0402,ESP32_WROVER_EAGLE-LTSPICE_C0402,"C1, C3","CAPACITOR, European symbol",,,,,,,,,NONE,C
+4,10K,ESP32_WROVER_EAGLE-LTSPICE_RR0402,ESP32_WROVER_EAGLE-LTSPICE_R0402,"R1, R2, R3, R4","RESISTOR, European symbol",,,,,,,,,NONE,R
+1,10uF,ESP32_WROVER_EAGLE-LTSPICE_CC0402,ESP32_WROVER_EAGLE-LTSPICE_C0402,C2,"CAPACITOR, European symbol",,,,,,,,,NONE,C
+1,4.7uF,ESP32_WROVER_EAGLE-LTSPICE_CC0402,ESP32_WROVER_EAGLE-LTSPICE_C0402,C4,"CAPACITOR, European symbol",,,,,,,,,NONE,C
+2,BSS138,BSS138,SOT95P240X111-3N,"Q1, Q2","Check availability","In Stock",https://www.snapeda.com/parts/BSS138/Onsemi/view-part/?ref=eda,"                                                      N-Channel 50 V 220mA (Ta) 350mW (Ta) Surface Mount SOT-23-3                                              ",onsemi,BSS138,"SOT-23-3 ON Semiconductor",None,https://www.snapeda.com/parts/BSS138/Onsemi/view-part/?ref=snap,,
+1,MAX30102EFD+T,MAX30102EFD+T,XDCR_MAX30101EFD+,U1,"Check availability","In Stock",https://www.snapeda.com/parts/MAX30102EFD+T/Analog+Devices/view-part/?ref=eda,"                                                      High-Sensitivity Pulse Oximeter and Heart-Rate Sensor for Wearable Health                                              ","Analog Devices",MAX30102EFD+T,"OLGA-14 Maxim",None,https://www.snapeda.com/parts/MAX30102EFD+T/Analog+Devices/view-part/?ref=snap,,
+1,TEST_PADSTEST,TEST_PADSTEST,TEST_PADS,U$1,,,,,,,,,,,

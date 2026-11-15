@@ -1,0 +1,7 @@
+Designator,Component,Number,Cost per unit - currency,Total cost - currency,Source of materials,Material type
+U1,Analog Devices / Maxim MAX30102 High-Sensitivity Pulse Oximeter & PPG Module (MAX30102EFD+T),1,13.41 EUR,13.41 EUR,https://nl.farnell.com/en-NL/analog-devices/max30102efd-t/pulse-oximeter-heart-rate-18bit/dp/3921258,Semiconductor
+"Q1, Q2","ON Semi BSS138 N-Channel Logic-Level MOSFET (SOT-23, Level Shifter)",2,0.335 EUR,0.670 EUR,https://ro.mouser.com/en/ProductDetail/onsemi/BSS138?qs=HK%252BeIG1iaahCeqBvjB4arg%3D%3D,Semiconductor
+"R1, R2, R3, R4","ROHM 10k Ohm Thick Film Resistor 1% (0402, ESR01MZPF1002, I2C Pull-ups)",4,0.232 EUR,0.928 EUR,https://ro.mouser.com/en/ProductDetail/ROHM-Semiconductor/ESR01MZPF1002?qs=sGAEpiMZZMvdGkrng054t621aZ%2Fa1rAR0FrizyEZ2Lk1KzHmm6kXuw%3D%3D,Ceramic
+"C1, C3","Vishay 0.1uF 16V Ceramic Decoupling Capacitor X7R (0402, VJ0402Y104JXQCW1BC)",2,0.138 EUR,0.276 EUR,https://ro.mouser.com/en/ProductDetail/Vishay-Vitramon/VJ0402Y104JXQCW1BC?qs=ewU8DgeX1VJgmvBLeg7HiQ%3D%3D,Ceramic
+C4,"TDK 4.7uF 10V Ceramic Capacitor X5R (0402, C1005X5R1A475K050BC)",1,0.215 EUR,0.215 EUR,https://ro.mouser.com/en/ProductDetail/TDK/C1005X5R1A475K050BC?qs=6JAMGB%252BEdkwNVJnvSHlfuQ%3D%3D,Ceramic
+C2,"Murata 10uF 6.3V Ceramic Capacitor X5R (0402, GRM155D70G106ME18D)",1,0.31 EUR,0.31 EUR,https://ro.mouser.com/en/ProductDetail/Murata-Electronics/GRM155D70G106ME18D?qs=doiCPypUmgEf2sthzNH4lA%3D%3D,Ceramic

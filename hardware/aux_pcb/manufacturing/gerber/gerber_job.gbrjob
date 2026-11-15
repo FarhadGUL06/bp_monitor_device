@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-11-14T17:33:39Z",
+        "GenerationSoftware": {
+            "Application": "Fusion Electronics",
+            "Vendor": "Autodesk",
+            "Version": "9.7.0"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.67,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "BP_Monitor_Aux"
+        },
+        "Owner": "Farhad Ali Irinel Gul",
+        "Size": {
+            "X": 40,
+            "Y": 40
+        }
+    }
+}

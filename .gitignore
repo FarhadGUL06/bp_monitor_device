@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# PlatformIO
+.pio/
+
+# Recordings made with the acquisition software contain participant data: never commit them
+software/data_200hz/measurements/*
+!software/data_200hz/measurements/.gitkeep
+*_participant_key*
+
+# Editors, OS and sync tools
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.sync-conflict-*

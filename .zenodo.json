@@ -1,0 +1,38 @@
+{
+  "title": "Center-of-Pressure guided finger-press sensor: hardware, firmware and acquisition software",
+  "upload_type": "software",
+  "description": "Open-source design files (PCBs with manufacturing outputs, CAD, CNC plates), ESP32-C6 firmware, desktop acquisition and guidance software, and force-calibration scripts and recordings for a finger-press oscillometry research prototype with three force sensors and a dual-wavelength PPG sensor. Hardware: CERN-OHL-P-2.0; firmware, software and scripts: MIT; documentation and recordings: CC-BY-4.0 (see LICENSE.md). The blood-pressure analysis pipeline is released separately (https://github.com/FarhadGUL06/bp_monitor_ml).",
+  "creators": [
+    {
+      "name": "Gul, Farhad Ali Irinel",
+      "affiliation": "National University of Science and Technology POLITEHNICA Bucharest"
+    },
+    {
+      "name": "Tudose, Dan",
+      "affiliation": "National University of Science and Technology POLITEHNICA Bucharest"
+    }
+  ],
+  "license": "cern-ohl-p-2.0",
+  "keywords": [
+    "open hardware",
+    "cuffless blood pressure",
+    "finger-press oscillometry",
+    "photoplethysmography",
+    "center of pressure"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3390/s26175563",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.21490890",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "version": "1.0.0"
+}

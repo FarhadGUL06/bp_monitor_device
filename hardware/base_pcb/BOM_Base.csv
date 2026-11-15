@@ -1,0 +1,10 @@
+Designator,Component,Number,Cost per unit - currency,Total cost - currency,Source of materials,Material type
+"U3, U4, U5","Honeywell MicroForce Force Sensor (15N, SPI, FMAMSDXX015WCSC3)",3,45.18 EUR,135.54 EUR,https://ro.mouser.com/ProductDetail/785-FMAMSDXX015WCSC3,Semiconductor
+U7,"Torex 1.8V 1A High-Speed LDO Regulator (SOT-25, XC6220B181MR-G)",1,0.843 EUR,0.843 EUR,https://ro.mouser.com/c/?q=XC6220B181MR-G,Semiconductor
+Q1,"Diodes Inc. P-Channel MOSFET 20V 4.2A (SOT-23, DMG2305UX-7)",1,0.37 EUR,0.37 EUR,https://ro.mouser.com/en/ProductDetail/Diodes-Incorporated/DMG2305UX-7?qs=L1DZKBg7t5F%2FNBHrjfxC%252Bg%3D%3D,Semiconductor
+D2,"AVX Schottky Barrier Diode 20V 2A (0805, SD0805S020S1R0)",1,0.611 EUR,0.611 EUR,https://ro.mouser.com/c/?q=SD0805S020S1R0,Semiconductor
+"R7, R8, R11, R12","ROHM 10k Ohm Thick Film Resistor 1% (0402, ESR01MZPF1002)",4,0.232 EUR,0.928 EUR,https://ro.mouser.com/en/ProductDetail/ROHM-Semiconductor/ESR01MZPF1002?qs=sGAEpiMZZMvdGkrng054t621aZ%2Fa1rAR0FrizyEZ2Lk1KzHmm6kXuw%3D%3D,Ceramic
+R1_PWRUSB,"Vishay 100k Ohm Thick Film Resistor 1% (0402, RCS0402100KFKED)",1,0.163 EUR,0.163 EUR,https://ro.mouser.com/en/ProductDetail/Vishay-Draloric/RCS0402100KFKED?qs=sGAEpiMZZMvdGkrng054t5h1zTYPh4vhnEDNYmKwEJ%2FEM%252B7yUpdiGg%3D%3D,Ceramic
+C1_BAT3,"TDK 4.7uF 10V Ceramic Capacitor X5R (0402, C1005X5R1A475K050BC)",1,0.215 EUR,0.215 EUR,https://ro.mouser.com/en/ProductDetail/TDK/C1005X5R1A475K050BC?qs=6JAMGB%252BEdkwNVJnvSHlfuQ%3D%3D,Ceramic
+C1_BAT4,"KYOCERA AVX 47uF 6.3V Ceramic Capacitor X5R (0603, KGM15CR50G476MT)",1,0.731 EUR,0.731 EUR,https://ro.mouser.com/en/ProductDetail/KYOCERA-AVX/KGM15CR50G476MT?qs=Jm2GQyTW%2FbhqkJk6NFwd8A%3D%3D,Ceramic
+JP1,"Molex 6-Pin Right-Angle Header Strip 2.54mm Pitch (22-12-2061, 2x used for 12-pin interface)",2,1.088 EUR,2.176 EUR,https://ro.farnell.com/molex/22-12-2061/conn-r-a-pin-hdr-6pos-1row-2-54mm/dp/3049508,Metal/Polymer

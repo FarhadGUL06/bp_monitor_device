@@ -1,0 +1,17 @@
+# Calibration and analysis scripts in this folder (Python 3.10+)
+numpy>=1.22
+pandas>=1.5
+scipy>=1.9
+matplotlib>=3.5
+scikit-learn>=1.1
+pyserial>=3.5        # record_weights.py, position_invariance_test.py
+jupyter>=1.0         # *.ipynb
+# tkinter is required by record_weights.py and position_invariance_test.py;
+# it ships with the python.org installers (Linux: install the python3-tk package).
+
+# Tested environment (Nov 2026): compute_coeffs.ipynb and compute_correction.ipynb reproduce
+# the coefficients in software/core/variables.py exactly; the position-test scripts
+# reproduce the reported 4.72 g / 32.96 g.
+#   Python 3.10.12, numpy 2.2.6, pandas 2.3.3, scipy 1.15.3, scikit-learn 1.7.2,
+#   matplotlib 3.10.9, nbconvert 7.17.2
+# record_weights.py and position_invariance_test.py need the device and were not re-run.
