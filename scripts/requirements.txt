@@ -3,6 +3,7 @@ numpy>=1.22
 pandas>=1.5
 scipy>=1.9
 matplotlib>=3.5
+seaborn>=0.12        # plot_invariance_results.py, plot_multi_model_invariance.py
 scikit-learn>=1.1
 pyserial>=3.5        # record_weights.py, position_invariance_test.py
 jupyter>=1.0         # *.ipynb
@@ -14,4 +15,5 @@ jupyter>=1.0         # *.ipynb
 # reproduce the reported 4.72 g / 32.96 g.
 #   Python 3.10.12, numpy 2.2.6, pandas 2.3.3, scipy 1.15.3, scikit-learn 1.7.2,
 #   matplotlib 3.10.9, nbconvert 7.17.2
-# record_weights.py and position_invariance_test.py need the device and were not re-run.
+# record_weights.py (binary firmware, 200 Hz) was used for weights/check_2026 and
+# weights/bus_new (December 2026); position_invariance_test.py needs the device and was not re-run.

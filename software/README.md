@@ -27,6 +27,24 @@ Launch the application in either Ramp-Up or Ramp-Down mode:
   python main.py -d
   ```
 
+## Participants and recordings
+
+1. **Register each participant once:** `python register_user.py` asks for the name, email
+   and metadata and assigns a pseudonymous ID (`U001`, `U002`, ...). Names and emails are
+   written only to `data_200hz/01_participant_key.csv`; keep that file confidential and
+   never share it (it is git-ignored). `python show_users.py` lists the registered IDs.
+2. **Serial port:** the application connects automatically to the first serial port whose
+   description contains "ESP32" or "USB"; unplug other USB-serial devices if it picks the
+   wrong one.
+3. **Each recording:** select the participant and the activity, press
+   *START MEASUREMENT*, and let the participant follow the pace corridor. When the cuff
+   reading is available, type SYS, DIA and HR and press *SAVE REFERENCE*. Without this
+   step the recording has no reference file.
+4. **Files:** `data_200hz/measurements/device_signals_<mode>/<ID>_<date>_<time>_<activity>_<mode>_<entry>_sig.csv`
+   (one row per packet) and the matching `reference_labels_<mode>/..._ref.csv` (cuff
+   reading, session tare codes, contact area). Columns are described in
+   `sample_data/README.md`, which also contains one example recording.
+
 ## Force calibration coefficients
 
 The built-in coefficients in `core/variables.py` belong to the device used to collect the
