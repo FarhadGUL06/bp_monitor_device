@@ -34,11 +34,8 @@ void setup()
 {
     Serial.begin(2000000);
     Wire.begin(PIN_SDA, PIN_SCL);
-    // I2C runs at 1 MHz, above the MAX30102 datasheet maximum of 400 kHz. This is the
-    // configuration used for all published recordings: reads were reliable on the tested
-    // hardware and the 200 Hz timer-paced packet rate is unaffected. Builders seeing I2C
-    // errors can use 400000; one FIFO sample (6 bytes) still fits in the 5 ms period.
-    Wire.setClock(1000000);
+    // 400 kHz, the MAX30102 maximum (the dataset was recorded with 1 MHz, see force.h).
+    Wire.setClock(I2C_CLOCK_HZ);
     delay(2000);
 
     setup_force(PIN_SCK, PIN_MISO, PIN_CS1, PIN_CS2, PIN_CS3);

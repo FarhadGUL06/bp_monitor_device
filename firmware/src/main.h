@@ -42,7 +42,8 @@ esp_timer_handle_t periodic_timer;
 portMUX_TYPE timer_mux = portMUX_INITIALIZER_UNLOCKED;
 volatile bool flag_sample = false;
 
-// This struct is exactly 35 bytes
+// This struct is exactly 41 bytes (packed): 2 marker + 4 timestamp + 3x4 force + 3x4 temperature
+// + 3x1 status + 2x4 optical
 struct __attribute__((packed)) FullDataPacket {
     uint8_t  start_marker[2] = {0xAA, 0xBB}; 
     uint32_t timestamp_us;   // 4 bytes

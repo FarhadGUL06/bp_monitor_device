@@ -13,6 +13,12 @@ typedef struct data_raw_t {
 
 extern SPIClass spi_port;
 
+// Bus clocks, within the datasheet limits. The published dataset (tag v1.0.0-collection)
+// was recorded with I2C at 1 MHz and the default SPI clock (1 MHz); a bench check with
+// 0-300 g showed the same packet rate, timing and force response with these values.
+const uint32_t SPI_CLOCK_HZ = 500000;   // FMA series: max 800 kHz
+const uint32_t I2C_CLOCK_HZ = 400000;   // MAX30102: max 400 kHz
+
 // Full-scale force for sensor (FMAMSDXX015WCSC3) in Newtons
 const uint8_t FORCE_RATED = 15;
 // 80% of 14-bit range corresponds to rated force

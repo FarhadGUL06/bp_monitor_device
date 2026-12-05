@@ -8,6 +8,7 @@ SPIClass spi_port(FSPI);
     @return data_raw_t struct containing raw status, force, and temperature
 */
 data_raw_t read_force_sensor(uint8_t cs_pin) {
+    spi_port.beginTransaction(SPISettings(SPI_CLOCK_HZ, MSBFIRST, SPI_MODE0));
     digitalWrite(cs_pin, LOW);
 
     uint8_t buf[4] = {0};
@@ -16,6 +17,7 @@ data_raw_t read_force_sensor(uint8_t cs_pin) {
     }
 
     digitalWrite(cs_pin, HIGH);
+    spi_port.endTransaction();
 
     data_raw_t sensor_data;
 
