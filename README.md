@@ -1,4 +1,4 @@
-# Center-of-Pressure guided finger-press sensor (HardwareX release)
+# Center-of-Pressure guided finger-press sensor
 
 Open-source research prototype for finger-press oscillometry: three Honeywell FMA
 force sensors (15 N, SPI) in a triangular layout around a MAX30102 dual-wavelength
