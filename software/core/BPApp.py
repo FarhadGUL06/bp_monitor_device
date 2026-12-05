@@ -515,8 +515,10 @@ class BPApp(tk.Tk):
             
             cx, cy = self.curr_cop['x'], self.curr_cop['y']
 
-            # Square centering window on the normalised CoP index (see PhysicsEngine.compute_center_cop)
-            is_centered_bool = (abs(cx) < 0.15 and abs(cy) < 0.15)
+            # Square centering window on the normalised CoP index (see PhysicsEngine.compute_center_cop).
+            # Below the contact threshold the index is (0, 0) by definition, so require contact first.
+            has_contact = self.curr_cop['total'] > 0
+            is_centered_bool = has_contact and (abs(cx) < 0.15 and abs(cy) < 0.15)
 
             if self.recording_mode and self.bp_algo.triggered and len(self.bp_algo.buffer_pressure) > 0:
                 elapsed = t_hw - self.rec_start_time
@@ -606,11 +608,12 @@ class BPApp(tk.Tk):
         
         # 5. Centering Visual (Always use the latest calculated COP)
         cx, cy = self.curr_cop['x'], self.curr_cop['y']
-        is_centered_safe = (abs(cx) < 0.15 and abs(cy) < 0.15)
+        has_contact = self.curr_cop['total'] > 0
+        is_centered_safe = has_contact and (abs(cx) < 0.15 and abs(cy) < 0.15)
         scale_factor = 45
         px = self.cv_center + (cx * scale_factor)
         py = self.cv_center - (cy * scale_factor)
-        color = "#4caf50" if is_centered_safe else "red"
+        color = "#9e9e9e" if not has_contact else ("#4caf50" if is_centered_safe else "red")  # grey = no contact
         cursor_dot_size = 6
         self.cv.coords(self.cursor, px-cursor_dot_size, py-cursor_dot_size, px+cursor_dot_size, py+cursor_dot_size)
         self.cv.itemconfig(self.cursor, fill=color)

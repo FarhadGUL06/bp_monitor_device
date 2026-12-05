@@ -27,6 +27,15 @@ Launch the application in either Ramp-Up or Ramp-Down mode:
   python main.py -d
   ```
 
+## Force calibration coefficients
+
+The built-in coefficients in `core/variables.py` belong to the device used to collect the
+published dataset. A newly built device must be calibrated with the workflow in
+`../scripts/README.md`; copy the resulting `coefficients.json` to `core/coefficients.json`
+(or set the environment variable `BP_COEFFS_FILE` to its path). At start-up the
+application prints which coefficients it uses (`[CALIBRATION] Using ...`). Startup taring
+only removes the zero offset; it does not replace this calibration.
+
 ## Startup & Automatic Taring
 
 * **Mandatory 10-Second Taring:** Every time the application starts, a **10-second automatic baseline calibration / taring session** runs.

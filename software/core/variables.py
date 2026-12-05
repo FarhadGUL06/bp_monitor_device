@@ -68,4 +68,26 @@ class Coeffs:
 # Zero-load channel codes of the calibrated device, recorded during the dead-weight calibration
 FACTORY_OFFSETS = [3683.4, 4381.1, 4078.1]
 
+# Coefficients of another device: copy scripts/weights/<device>/coefficients.json (written by the
+# two calibration notebooks) to software/core/coefficients.json, or point BP_COEFFS_FILE to it.
+# Without such a file the built-in values above (data-collection device dev1) are used.
+import json as _json
+import os as _os
+_coeff_file = _os.environ.get("BP_COEFFS_FILE") or _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),
+                                                                 "coefficients.json")
+if _os.path.exists(_coeff_file):
+    with open(_coeff_file) as _f:
+        _cal = _json.load(_f)
+    _missing = [k for k in ("W1_LIN", "W2_LIN", "W3_LIN", "CORR_A", "CORR_B", "CORR_C", "FACTORY_OFFSETS")
+                if k not in _cal]
+    if _missing:
+        raise ValueError(f"{_coeff_file} lacks {_missing}: run compute_coeffs.ipynb, then compute_correction.ipynb")
+    for _k in ("W1_LIN", "W2_LIN", "W3_LIN", "CORR_A", "CORR_B", "CORR_C"):
+        setattr(Coeffs, _k, float(_cal[_k]))
+    FACTORY_OFFSETS = [float(v) for v in _cal["FACTORY_OFFSETS"]]
+    COEFFS_SOURCE = f"{_coeff_file} (device {_cal.get('device', '?')})"
+else:
+    COEFFS_SOURCE = "built-in coefficients of the data-collection device (dev1)"
+print(f"[CALIBRATION] Using {COEFFS_SOURCE}")
+
 

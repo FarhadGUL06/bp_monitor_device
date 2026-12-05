@@ -19,7 +19,7 @@ File name stem: `<participant>_<date>_<time>_<activity>_<protocol>_<entry_id>`.
 | `p1_temp`, `p2_temp`, `p3_temp` | °C | Temperatures reported by the force sensors |
 | `ir`, `red` | ADC count | MAX30102 infrared (880 nm) and red (660 nm) samples |
 | `computed_pressure` | mmHg | Nominal contact pressure: calibrated mass / contact area (1.10 cm²) × 0.7356; not arterial pressure |
-| `is_centered` | 0/1 | 1 if the centering index was inside the target window (\|x\| < 0.15 and \|y\| < 0.15) |
+| `is_centered` | 0/1 | 1 if the centering index was inside the target window (\|x\| < 0.15 and \|y\| < 0.15). In the published recordings it is also 1 for samples without finger contact, where the index is set to 0 (rows with `center_deviation_ox` = `center_deviation_oy` = 0, about 3 % of samples, at the start and end of a recording); use those two columns to exclude them. The released software records 0 without contact. |
 | `center_deviation_ox`, `center_deviation_oy` | – | Normalized centering index x, y (dimensionless, see `core/PhysicsEngine.py`) |
 | `pressure_deviation_target` | mmHg | `computed_pressure` minus the pacing-corridor target at that time |
 | `analysis_started` | 0/1 | 1 during the active part of the press used for analysis (inside the protocol pressure range) |
