@@ -1525,7 +1525,9 @@ by exp-lbrs.ulp</description>
 <part name="Q1" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="ESP32_WROVER_SPARKFUN-DISCRETESEMI_MOSFET_PCH" device="-DMG2305UX-7" value="20V/4.2A/52mΩ/1.4W"/>
 <part name="D2" library="ESP32_C6_Library" library_urn="urn:adsk.wipprod:fs.file:vf.LdHig9H2ThuHccBCMIuJjw" deviceset="ESP32_WROVER_AVX---SD0805S020S1R0_AVX_SD0805S020S1R0" device="AVX_SD0805S020S1R0_0_0" value="ESP32_WROVER_AVX---SD0805S020S1R0_AVX_SD0805S020S1R0AVX_SD0805S020S1R0_0_0"/>
 <part name="SUPPLY11" library="Power_Symbols" deviceset="GND-BAR" device="" value="GND"/>
-<part name="U5" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="FMAMSDXX025WCSC3" device="FMAMSDXX025WCSC3_HNW" value="FMAMSDXX025WCSC3FMAMSDXX025WCSC3_HNW"/>
+<part name="U5" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="FMAMSDXX025WCSC3" device="FMAMSDXX025WCSC3_HNW" value="FMAMSDXX025WCSC3FMAMSDXX025WCSC3_HNW">
+<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX015WCSC3"/>
+</part>
 <part name="SUPPLY15" library="Power_Symbols" deviceset="3V3-CIRCLE" device="" value="3V3"/>
 <part name="SUPPLY24" library="Power_Symbols" deviceset="GND-BAR" device="" value="GND"/>
 <part name="R7" library="ESP32_C6_Library" library_urn="urn:adsk.wipprod:fs.file:vf.LdHig9H2ThuHccBCMIuJjw" deviceset="ESP32_WROVER_EAGLE-LTSPICE_R" device="R0402" value="10K"/>
@@ -1533,10 +1535,14 @@ by exp-lbrs.ulp</description>
 <part name="SUPPLY13" library="Power_Symbols" deviceset="3V3-CIRCLE" device="" value="3V3"/>
 <part name="R11" library="ESP32_C6_Library" library_urn="urn:adsk.wipprod:fs.file:vf.LdHig9H2ThuHccBCMIuJjw" deviceset="ESP32_WROVER_EAGLE-LTSPICE_R" device="R0402" value="10K"/>
 <part name="R12" library="ESP32_C6_Library" library_urn="urn:adsk.wipprod:fs.file:vf.LdHig9H2ThuHccBCMIuJjw" deviceset="ESP32_WROVER_EAGLE-LTSPICE_R" device="R0402" value="10K"/>
-<part name="U3" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="FMAMSDXX025WCSC3" device="FMAMSDXX025WCSC3_HNW"/>
+<part name="U3" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="FMAMSDXX025WCSC3" device="FMAMSDXX025WCSC3_HNW">
+<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX015WCSC3"/>
+</part>
 <part name="SUPPLY19" library="Power_Symbols" deviceset="3V3-CIRCLE" device="" value="3V3"/>
 <part name="SUPPLY20" library="Power_Symbols" deviceset="GND-BAR" device="" value="GND"/>
-<part name="U4" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="FMAMSDXX025WCSC3" device="FMAMSDXX025WCSC3_HNW"/>
+<part name="U4" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="FMAMSDXX025WCSC3" device="FMAMSDXX025WCSC3_HNW">
+<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX015WCSC3"/>
+</part>
 <part name="SUPPLY21" library="Power_Symbols" deviceset="3V3-CIRCLE" device="" value="3V3"/>
 <part name="SUPPLY22" library="Power_Symbols" deviceset="GND-BAR" device="" value="GND"/>
 <part name="U7" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" deviceset="XC6220B181MR-G" device="SOT-25_TOR"/>

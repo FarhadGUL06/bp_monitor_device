@@ -31,8 +31,8 @@ revision of the tested prototypes. Licence: CERN-OHL-P-2.0.
    (2 layers, 1.6 mm FR-4, standard options; the layouts pass the JLCPCB 2-layer design
    rules in `jlcpcb-2layers.dru`).
 2. Order the components from `BOM_Base.csv` and `BOM_Aux.csv`. The force sensors are
-   FMAMSDXX015WCSC3 (15 N); the design files label them FMAMSDXX025WCSC3, which has the
-   same footprint.
+   FMAMSDXX015WCSC3 (15 N), as in the design files and parts lists; only the library
+   footprint is named FMAMSDXX025WCSC3_HNW (25 N variant, same package and pinout).
 3. For machine assembly, use the files in `manufacturing/assembly/`. The prototypes
    were assembled by hand (assembly steps in the article).
 

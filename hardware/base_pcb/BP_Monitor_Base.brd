@@ -3546,17 +3546,17 @@ by exp-lbrs.ulp</description>
 <element name="U3" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" package="FMAMSDXX025WCSC3_HNW" value="FMAMSDXX025WCSC3FMAMSDXX025WCSC3_HNW" x="16.811309375" y="20.211309375" smashed="yes">
 <attribute name="COPYRIGHT" value="Copyright (C) 2025 Ultra Librarian. All rights reserved." x="34.591309375" y="13.861309375" size="1.778" layer="27" display="off"/>
 <attribute name="MANUFACTURER_NAME" value="Honeywell" x="34.591309375" y="13.861309375" size="1.778" layer="27" display="off"/>
-<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX025WCSC3" x="34.591309375" y="13.861309375" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX015WCSC3" x="34.591309375" y="13.861309375" size="1.778" layer="27" display="off"/>
 </element>
 <element name="U4" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" package="FMAMSDXX025WCSC3_HNW" value="FMAMSDXX025WCSC3FMAMSDXX025WCSC3_HNW" x="43.057" y="20.243" smashed="yes" rot="R180">
 <attribute name="COPYRIGHT" value="Copyright (C) 2025 Ultra Librarian. All rights reserved." x="16.387" y="26.593" size="1.778" layer="27" rot="R180" display="off"/>
 <attribute name="MANUFACTURER_NAME" value="Honeywell" x="16.387" y="26.593" size="1.778" layer="27" rot="R180" display="off"/>
-<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX025WCSC3" x="16.387" y="26.593" size="1.778" layer="27" rot="R180" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX015WCSC3" x="16.387" y="26.593" size="1.778" layer="27" rot="R180" display="off"/>
 </element>
 <element name="U5" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" package="FMAMSDXX025WCSC3_HNW" value="FMAMSDXX025WCSC3FMAMSDXX025WCSC3_HNW" x="30" y="46.20776875" smashed="yes" rot="R270">
 <attribute name="COPYRIGHT" value="Copyright (C) 2025 Ultra Librarian. All rights reserved." x="23.65" y="10.64776875" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="MANUFACTURER_NAME" value="Honeywell" x="23.65" y="10.64776875" size="1.778" layer="27" rot="R270" display="off"/>
-<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX025WCSC3" x="23.65" y="10.64776875" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="FMAMSDXX015WCSC3" x="23.65" y="10.64776875" size="1.778" layer="27" rot="R270" display="off"/>
 </element>
 <element name="U7" library="ESP32_S3_Library" library_urn="urn:adsk.wipprod:fs.file:vf.6WMxpwtqQFmgd45e3jvzZA" package="SOT-25_TOR" value="XC6220B181MR-GSOT-25_TOR" x="55.4" y="63.8" smashed="yes">
 <attribute name="COPYRIGHT" value="Copyright (C) 2025 Ultra Librarian. All rights reserved." x="96.04" y="48.56" size="1.778" layer="27" display="off"/>
