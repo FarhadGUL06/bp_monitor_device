@@ -31,7 +31,14 @@ import math
 # Configuration
 # =========================
 
-CURRENT_DIR = "new_device"  # output sub-folder; dev1 holds the published recordings
+import argparse
+_ap = argparse.ArgumentParser(description="Record static dead-weight calibration data (200 Hz, 10 s per mass).")
+_ap.add_argument("--device", default="new_device",
+                 help="output folder under ./weights/ (default: new_device). dev1 holds the published "
+                      "recordings of the data-collection device; use a new name for a new device.")
+_ap.add_argument("--port", default=None, help="serial port (default: auto-detect)")
+ARGS = _ap.parse_args()
+CURRENT_DIR = ARGS.device
 RECORDS_DIR = f"./weights/{CURRENT_DIR}/"
 WEIGHTS = [0, 50, 100, 120, 150, 200, 220, 250, 300, 320, 350, 400]  # include 0 as default
 SERIAL_BAUD = 2000000  # must match Serial.begin() in firmware/src/main.cpp
@@ -356,7 +363,8 @@ def run_gui_loop():
 def main():
     global stop_program
     
-    ser = connect_serial()
+    ser = connect_serial(ARGS.port)
+    print(f"[INIT] Recordings are saved to {RECORDS_DIR}")
     
     # 1. Start Serial Reader (Background)
     serial_thread = threading.Thread(target=read_serial_thread, args=(ser,), daemon=True)

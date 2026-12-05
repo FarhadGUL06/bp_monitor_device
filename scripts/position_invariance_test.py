@@ -11,11 +11,19 @@ import tkinter as tk
 from tkinter import ttk
 import matplotlib.pyplot as plt
 import numpy as np
+import argparse
+import json
 
 # =========================
 # Configuration
 # =========================
-RECORDS_DIR = "weights/dev1_cop_performance"
+_ap = argparse.ArgumentParser(description="Nine-position test: a 200 g mass at 9 positions, per calibration model.")
+_ap.add_argument("--device", default="dev1",
+                 help="device name under ./weights/ (default: dev1, the data-collection device). For another "
+                      "device the test uses its own Hybrid coefficients from weights/<device>/coefficients.json.")
+ARGS = _ap.parse_args()
+DEVICE = ARGS.device
+RECORDS_DIR = f"weights/{DEVICE}_cop_performance"
 SERIAL_BAUD = 2000000
 SAMPLE_RATE = 200
 DURATION_SEC = 5
@@ -65,6 +73,13 @@ CALIBRATION_SETS = {
     }
 }
 
+if DEVICE != "dev1":
+    # The other sets above were fitted for dev1; a new device is tested with its own two-stage model.
+    _cal = json.load(open(os.path.join("weights", DEVICE, "coefficients.json")))
+    CALIBRATION_SETS = {"Hybrid": {"W1L": _cal["W1_LIN"], "W2L": _cal["W2_LIN"], "W3L": _cal["W3_LIN"],
+                                   "USE_CORR": True, "A": _cal["CORR_A"], "B": _cal["CORR_B"], "C": _cal["CORR_C"],
+                                   "OFFSETS": _cal["FACTORY_OFFSETS"]}}
+print(f"[INIT] Device {DEVICE}: results are saved to {RECORDS_DIR}/<model>/")
 os.makedirs(RECORDS_DIR, exist_ok=True)
 
 # =========================

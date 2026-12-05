@@ -1,0 +1,20 @@
+{
+  "device": "dev1",
+  "fitted_from": "./weights/dev1",
+  "stage1_fitted_on": "2026-12-04",
+  "stage1_model": "Linear Ridge (StandardScaler(with_mean=False) + Ridge(alpha=1.0), no intercept)",
+  "FACTORY_OFFSETS": [
+    3683.4,
+    4381.1,
+    4078.1
+  ],
+  "W1_LIN": 0.1370887994,
+  "W2_LIN": 0.1382372818,
+  "W3_LIN": 0.1377575702,
+  "stage1_fit_mae_g": 1.5977,
+  "CORR_A": 1.83484e-05,
+  "CORR_B": 1.0026942718,
+  "CORR_C": -1.3031081802,
+  "stage2_fit_mae_g": 1.1907,
+  "stage2_fitted_on": "2026-12-04"
+}

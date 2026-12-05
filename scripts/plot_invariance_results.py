@@ -9,7 +9,11 @@ import argparse
 # =========================
 # Configuration
 # =========================
-BASE_RECORDS_DIR = "weights/dev1_cop_performance"
+import argparse as _argparse
+_dev = _argparse.ArgumentParser(add_help=False)
+_dev.add_argument("--device", default="dev1", help="device name under ./weights/ (default: dev1)")
+DEVICE, _REST = _dev.parse_known_args()
+BASE_RECORDS_DIR = f"weights/{DEVICE.device}_cop_performance"
 VIS_SCALE = 45.0
 ACTUAL_WEIGHT_G = 200.0
 
@@ -108,8 +112,9 @@ def plot_primary_comparison(target_models=("Linear_Ridge", "Hybrid"), out_name="
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Nine-position test: compare calibration models.")
+    ap.add_argument("--device", default="dev1", help="device name under ./weights/ (default: dev1)")
     ap.add_argument("--models", nargs="+", default=["Linear_Ridge", "Hybrid"],
-                    help="sub-folders of weights/dev1_cop_performance; the article figure uses: Linear_Independent Hybrid")
+                    help="sub-folders of weights/<device>_cop_performance; the article figure uses: Linear_Independent Hybrid")
     ap.add_argument("--out", default="primary_model_comparison.png")
     args = ap.parse_args()
     plot_primary_comparison(args.models, args.out)

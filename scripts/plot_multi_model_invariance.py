@@ -8,7 +8,13 @@ import glob
 # =========================
 # Configuration
 # =========================
-BASE_RECORDS_DIR = "weights/dev1_cop_performance"
+import argparse as _argparse
+_dev = _argparse.ArgumentParser(add_help=False)
+_dev.add_argument("--device", default="dev1", help="device name under ./weights/ (default: dev1)")
+DEVICE, _REST = _dev.parse_known_args()
+if _REST:
+    _dev.error(f"unknown arguments {_REST}; usage: python %s [--device NAME]" % __file__.split("/")[-1].split("\\")[-1])
+BASE_RECORDS_DIR = f"weights/{DEVICE.device}_cop_performance"
 VIS_SCALE = 45.0
 ACTUAL_WEIGHT_G = 200.0
 
