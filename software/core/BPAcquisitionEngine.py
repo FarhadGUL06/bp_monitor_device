@@ -94,7 +94,7 @@ class BPAcquisitionEngine:
                 t3 = f"{raw_data.get('p3_temp', 0):.2f}" 
 
                 self.csv_writer.writerow([
-                    self.current_entry_id, f"{timestamp:.3f}",
+                    self.current_entry_id, f"{timestamp:.6f}",
                     raw_data.get('p1_raw',0), raw_data.get('p2_raw',0), raw_data.get('p3_raw',0),
                     t1, t2, t3,
                     raw_data.get('ir',0), raw_data.get('red',0),

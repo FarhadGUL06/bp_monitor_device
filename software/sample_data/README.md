@@ -14,7 +14,7 @@ File name stem: `<participant>_<date>_<time>_<activity>_<protocol>_<entry_id>`.
 | Column | Unit | Description |
 | --- | --- | --- |
 | `entry_id` | – | Recording identifier (same in both files) |
-| `timestamp` | s | Microcontroller clock (`micros()` / 1e6) when the packet was assembled, 1 ms resolution |
+| `timestamp` | s | Microcontroller clock (`micros()` / 1e6) when the packet was assembled; 1 ms resolution in this sample and in the published dataset, 1 µs in files saved by the released software |
 | `p1_raw`, `p2_raw`, `p3_raw` | code (14-bit) | Raw force sensor outputs (sensors U5, U3, U4 = chip selects CS1, CS2, CS3) |
 | `p1_temp`, `p2_temp`, `p3_temp` | °C | Temperatures reported by the force sensors |
 | `ir`, `red` | ADC count | MAX30102 infrared (880 nm) and red (660 nm) samples |
