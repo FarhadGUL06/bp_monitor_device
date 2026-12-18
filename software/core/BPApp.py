@@ -852,7 +852,7 @@ class BPApp(tk.Tk):
         # 1. DEFLATING MESSAGES
         if self.collection_mode == "deflating":
             if status == "WAITING_FOR_PRESSURE":
-                self.lbl_instr.config(text="1. PRESS HARD (>160 mmHg).\nThen HOLD.", bg="#fff9c4", fg="#fbc02d")
+                self.lbl_instr.config(text=f"1. PRESS HARD (>{variables.OCCLUSION_PRESSURE:g} mmHg).\nThen HOLD.", bg="#fff9c4", fg="#fbc02d")
             elif status == "ARMED_HOLD":
                 self.lbl_instr.config(text="2. HOLD STEADY...\nNow SLOWLY relax your finger.", bg="#ffebee", fg="#d32f2f")
             elif status == "RECORDING":
@@ -861,7 +861,7 @@ class BPApp(tk.Tk):
         # 2. INFLATING MESSAGES
         else:
             if status == "WAITING_FOR_PRESSURE":
-                self.lbl_instr.config(text="1. READY.\nTouch lightly to start (Wait for >15 mmHg).", bg="#e3f2fd", fg="#0d47a1")
+                self.lbl_instr.config(text=f"1. READY.\nTouch lightly to start (Wait for >{variables.INFLATING_START_P:g} mmHg).", bg="#e3f2fd", fg="#0d47a1")
             elif status == "RECORDING":
                  self.lbl_instr.config(text="2. RAMP UP!\nSlowly INCREASE pressure following the guide.", bg="#e8f5e9", fg="#2e7d32")
 
