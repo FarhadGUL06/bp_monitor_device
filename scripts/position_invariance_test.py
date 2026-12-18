@@ -284,7 +284,7 @@ class InvarianceApp(tk.Tk):
         m = calculate_mass(latest_data['p1_raw'], latest_data['p2_raw'], latest_data['p3_raw'], offsets, coeffs)
         px, py = self.cx + (ox * self.scale), self.cy - (oy * self.scale)
         self.canvas.coords(self.cursor, px-6, py-6, px+6, py+6)
-        self.lbl_metrics.config(text=f"Mass: {m:.1f}g | OX: {ox:.2f} mm | OY: {oy:.2f} mm")
+        self.lbl_metrics.config(text=f"Mass: {m:.1f}g | OX index: {ox:.2f} | OY index: {oy:.2f}")
         self.lbl_raw.config(text=f"P1: {latest_data['p1_raw']} | P2: {latest_data['p2_raw']} | P3: {latest_data['p3_raw']}")
         self.after(20, self._update_loop)
 
@@ -294,7 +294,7 @@ class InvarianceApp(tk.Tk):
         plt.figure(figsize=(8, 8))
         for name, (ox, oy) in self.coord_map.items(): plt.scatter(ox*10, oy*10, marker='+', color='black', alpha=0.1)
         for res in all_results: plt.scatter(res['ox'], res['oy'], s=200, label=f"{res['pos']}: {res['mass']:.1f}g", alpha=0.9)
-        plt.title(f"Positional Invariance Grid ({self.cal_var.get()})"); plt.xlabel("OX (mm)"); plt.ylabel("OY (mm)")
+        plt.title(f"Positional Invariance Grid ({self.cal_var.get()})"); plt.xlabel("X centering index (normalized)"); plt.ylabel("Y centering index (normalized)")
         plt.legend(bbox_to_anchor=(1.05, 1)); plt.grid(True, alpha=0.3); plt.axis('equal'); plt.xlim(-15, 15); plt.ylim(-15, 15)
         plt.savefig(f"{target_dir}/invariance_grid_plot.png", dpi=300, bbox_inches='tight')
 
